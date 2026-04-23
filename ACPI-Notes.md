@@ -1,4 +1,4 @@
-## X230
+## ThinkPad X230
 Either ThinkLight or Backlight, you can't use both at the same time! One disables the other, even when controlled directly via `ectool`.
 
 ### Stock BIOS
