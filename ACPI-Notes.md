@@ -21,8 +21,8 @@ Can be turned off via ACPI/sysfs, but **not** turned on?! However, correct statu
 
 * sysfs: `/sys/class/leds/tpacpi::thinklight/brightness`
 * acpi_call:
-  * `\_SB.PCI0.LPC.EC.KBLT`: Correct value returned.
+  * `\_SB.PCI0.LPC.EC.KBLT`: Correct value returned. (`0x00`/`0x01`)
   * `\UCMS 13` (0x0d): Turns ThinkLight off!
   * `\UCMS 12` (0x0c): Nothing happens...
 
-But get/set/clear BIT(1) with `ectool -w 0x3b -z ...` works. Not an EC bug, looks like ACPI/SMM bug?
+But get/set/clear BIT(1) with `ectool -w 0x3b -z ...` works. **Not an EC bug, looks like ACPI/SMM bug?**
