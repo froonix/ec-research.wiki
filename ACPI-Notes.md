@@ -1,4 +1,4 @@
-## ThinkPad T440p
+## ThinkPad T440p/T450s
 ### Stock BIOS
 #### Keyboard Backlight
 Can be turned off/on (1-2) via ACPI/sysfs, get/set/clear BIT(6)/BIT(7) with `ectool -w 0x0d -z ...` works.
