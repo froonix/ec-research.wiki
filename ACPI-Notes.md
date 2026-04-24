@@ -9,9 +9,9 @@ Can be turned off (0) and on (1-2) via ACPI/sysfs, get/set/clear BIT(6)/BIT(7) w
   * `\_SB.PCI0.LPC.EC.HKEY.MLCS 1`: Turns backlight on (low).
   * `\_SB.PCI0.LPC.EC.HKEY.MLCS 2`: Turns backlight on (high).
   * `\_SB.PCI0.LPC.EC.HKEY.MLCG`: Correct value (bits) returned...
-    * `0x00` = Backlight off
-    * `0x01` = Backlight on (low)
-    * `0x02` = Backlight on (high)
+    * `0x50200` = Backlight off
+    * `0x50201` = Backlight on (low)
+    * `0x50202` = Backlight on (high)
 
 ### Coreboot (only T440p)
 #### Without Patch (2026-04-24)
@@ -44,10 +44,10 @@ Can be turned off (0) and on (1-2) via ACPI/sysfs, get/set/clear BIT(6)/BIT(7) w
   * `\_SB.PCI0.LPC.EC.HKEY.MLCS 1`: Turns backlight on (low).
   * `\_SB.PCI0.LPC.EC.HKEY.MLCS 2`: Turns backlight on (high).
   * `\_SB.PCI0.LPC.EC.HKEY.MLCG`: Correct value (bits) returned...
-    * `0x00` = Backlight off
-    * `0x01` = Backlight on (low)
-    * `0x02` = Backlight on (high)
-    * `0x10` = ThinkLight (!) on
+    * `0x00` (0x50200?) = Backlight off
+    * `0x01` (0x50201?) = Backlight on (low)
+    * `0x02` (0x50202?) = Backlight on (high)
+    * `0x10` (0x50210?) = ThinkLight (!) on
 
 #### ThinkLight
 Can be turned off via ACPI/sysfs, but **not** turned on?! However, correct status reported by all interfaces.
@@ -86,4 +86,25 @@ Can be turned off/on via ACPI/sysfs, correct status reported.
   * `\UCMS 12` (0x0c): Turns ThinkLight on.
 
 #### With Patch
-...
+##### Keyboard Backlight
+Can be turned off (0) and on (1-2) via ACPI/sysfs, correct status reported.
+
+* sysfs: `/sys/class/leds/tpacpi::kbd_backlight/brightness`
+* acpi_call:
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 0`: Turns backlight off.
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 1`: Turns backlight on (low).
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 2`: Turns backlight on (high).
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCG`: Correct value (bits) returned...
+    * `0x200` = Backlight off
+    * `0x201` = Backlight on (low)
+    * `0x202` = Backlight on (high)
+    * `0x210` = ThinkLight (!) on
+
+##### ThinkLight
+Can be turned off/on via ACPI/sysfs, correct status reported.
+
+* sysfs: `/sys/class/leds/tpacpi::thinklight/brightness`
+* acpi_call:
+  * `\_SB.PCI0.LPC.EC.KBLT`: Correct value returned. (`0x00`/`0x01`)
+  * `\UCMS 13` (0x0d): Turns ThinkLight off.
+  * `\UCMS 12` (0x0c): Turns ThinkLight on.
