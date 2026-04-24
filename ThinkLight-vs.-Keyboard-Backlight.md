@@ -29,7 +29,18 @@ Broken, wrong ACPI/sysfs status and can't be controlled via ACPI/sysfs!
     * `0x200` = Backlight on (high)
 
 #### With Patch
-...
+##### Keyboard Backlight
+Can be turned off (0) and on (1-2) via ACPI/sysfs, correct status reported.
+
+* sysfs: `/sys/class/leds/tpacpi::kbd_backlight/brightness`
+* acpi_call:
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 0`: Turns backlight off.
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 1`: Turns backlight on (low).
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 2`: Turns backlight on (high).
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCG`: Correct value (bits) returned...
+    * `0x200` = Backlight off
+    * `0x201` = Backlight on (low)
+    * `0x202` = Backlight on (high)
 
 ## ThinkPad X230
 Either ThinkLight or Backlight, you can't use both at the same time! One disables the other, even when controlled directly via `ectool`.
