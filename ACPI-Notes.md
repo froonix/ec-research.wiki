@@ -13,6 +13,24 @@ Can be turned off (0) and on (1-2) via ACPI/sysfs, get/set/clear BIT(6)/BIT(7) w
     * `0x01` = Backlight on (low)
     * `0x02` = Backlight on (high)
 
+### Coreboot (only T440p)
+#### Without Patch (2026-04-24)
+##### Keyboard Backlight
+Broken, wrong ACPI/sysfs status and can't be controlled via ACPI/sysfs!
+
+* sysfs: `/sys/class/leds/tpacpi::kbd_backlight/brightness` (always 0)
+* acpi_call:
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 0`: Nothing happens... (wrong bit in EC RAM toggled)
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 1`: Nothing happens... (wrong bit in EC RAM toggled)
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCS 2`: Nothing happens... (wrong bit in EC RAM toggled)
+  * `\_SB.PCI0.LPCB.EC.HKEY.MLCG`: Wrong value (bits) returned...
+    * `0x200` = Backlight off
+    * `0x200` = Backlight on (low)
+    * `0x200` = Backlight on (high)
+
+#### With Patch
+...
+
 ## ThinkPad X230
 Either ThinkLight or Backlight, you can't use both at the same time! One disables the other, even when controlled directly via `ectool`.
 
@@ -42,9 +60,9 @@ Can be turned off via ACPI/sysfs, but **not** turned on?! However, correct statu
 
 But get/set/clear BIT(1) with `ectool -w 0x3b -z ...` works. **Not an EC bug, looks like ACPI/SMM bug?**
 
-#### Coreboot
-##### Without Patch (2026-04-24)
-###### Keyboard Backlight
+### Coreboot
+#### Without Patch (2026-04-24)
+##### Keyboard Backlight
 Broken, wrong ACPI/sysfs status and can't be controlled via ACPI/sysfs!
 
 * sysfs: `/sys/class/leds/tpacpi::kbd_backlight/brightness` (always 0 / only 1 with ThinkLight enabled)
@@ -58,8 +76,8 @@ Broken, wrong ACPI/sysfs status and can't be controlled via ACPI/sysfs!
     * `0x200` = Backlight on (high)
     * `0x201` = ThinkLight (!) on
 
-###### ThinkLight
-Can be turned off via ACPI/sysfs and correct status reported.
+##### ThinkLight
+Can be turned off/on via ACPI/sysfs, correct status reported.
 
 * sysfs: `/sys/class/leds/tpacpi::thinklight/brightness`
 * acpi_call:
@@ -67,5 +85,5 @@ Can be turned off via ACPI/sysfs and correct status reported.
   * `\UCMS 13` (0x0d): Turns ThinkLight off.
   * `\UCMS 12` (0x0c): Turns ThinkLight on.
 
-##### With Patch
+#### With Patch
 ...
