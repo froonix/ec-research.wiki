@@ -1,3 +1,7 @@
+Linux `sysfs` charge behaviour:
+* `/sys/class/power_supply/BAT?/charge_behaviour`
+  - `[auto] inhibit-charge force-discharge`
+
 (With latest stock BIOS on all devices.)
 
 ## T450s
