@@ -1,0 +1,9 @@
+## T450s
+### Inhibit-Charge
+* When enabled: Immediately affects both batteries (BAT0/BAT1) and status of both batteries will be changed.
+* However, resetting it to `auto` leaves the other battery always in `inhibit-charge` behaviour!
+* Sometimes it throws an I/O error? (Seen on BAT1 after fiddling around with BAT0.)
+
+### Force-Discharge
+* Individual control for each battery, separate status.
+* Can be stopped by resetting the behaviour to `auto`.
