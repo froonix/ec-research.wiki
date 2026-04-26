@@ -1,4 +1,4 @@
-Linux `sysfs` charge behaviour:
+Linux `sysfs` charge behaviour with `thinkpad_acpi`:
 * `/sys/class/power_supply/BAT?/charge_behaviour`
   - `[auto] inhibit-charge force-discharge`
 
