@@ -1,3 +1,5 @@
+(With latest stock BIOS on all devices.)
+
 ## T450s
 ### Inhibit-Charge
 * When enabled: Immediately affects both batteries (BAT0/BAT1) and status of both batteries will be changed.
