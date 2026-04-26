@@ -28,7 +28,7 @@ Broken, wrong ACPI/sysfs status and can't be controlled via ACPI/sysfs!
     * `0x200` = Backlight on (low)
     * `0x200` = Backlight on (high)
 
-#### With Patch
+#### With Patch ([CB:92412](https://review.coreboot.org/c/coreboot/+/92412))
 ##### Keyboard Backlight
 Can be turned off (0) and on (1-2) via ACPI/sysfs, correct status reported.
 
@@ -96,7 +96,7 @@ Can be turned off/on via ACPI/sysfs, correct status reported.
   * `\UCMS 13` (0x0d): Turns ThinkLight off.
   * `\UCMS 12` (0x0c): Turns ThinkLight on.
 
-#### With Patch
+#### With Patch ([CB:92412](https://review.coreboot.org/c/coreboot/+/92412))
 ##### Keyboard Backlight
 Can be turned off (0) and on (1-2) via ACPI/sysfs, correct status reported.
 
