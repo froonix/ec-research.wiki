@@ -1,4 +1,4 @@
-| Function                                             | Register (BAT0) | Register (BAT1) | Value  | Human Readable   |
+| Function                                             | EC RAM (BAT0)   | EC RAM (BAT1)   | Value  | Human Readable   |
 | :---                                                 | :---:           | :---:           | :---   | :---             |
 | Start **Force Discharge** <br /> (Linux ACPI Style)  | `0xb4`          | `0xb5`          | `0x06` | BIT(1) \| BIT(2) |
 | Start **Force Discharge** <br /> (RAW/EC Style)      | `0xb4`          | `0xb5`          | `0x04` | BIT(2)           |
