@@ -2,7 +2,7 @@ Linux `sysfs` charge behaviour with `thinkpad_acpi`:
 * `/sys/class/power_supply/BAT?/charge_behaviour`
   - `[auto] inhibit-charge force-discharge`
 
-(With latest stock BIOS on all devices.)
+(With latest stock BIOS on all devices. Linux Kernel 6.1.x from Debian 12.)
 
 ## T450s
 ### Inhibit-Charge
