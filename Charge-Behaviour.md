@@ -2,8 +2,8 @@
 | :---                                                 | :---:           | :---:           | :---   | :---             |
 | Start **Force Discharge** <br /> (Linux ACPI Style)  | `0xb4`          | `0xb5`          | `0x06` | BIT(1) \| BIT(2) |
 | Start **Force Discharge** <br /> (RAW/EC Style)      | `0xb4`          | `0xb5`          | `0x04` | BIT(2)           |
-| Start **Inhibit Charge**                             | `0xb4`          | `0xb5`          | `0x02` | BIT(1)           |
 | Stop **Force Discharge** <br /> (Auto Charge?)       | `0xb4`          | `0xb5`          | `0x03` | BIT(0) \| BIT(1) |
+| Start **Inhibit Charge**                             | `0xb4`          | `0xb5`          | `0x02` | BIT(1)           |
 | Stop **Inhibit Charge** <br /> (Auto Charge?)        | `0xb4`          | `0xb5`          | `0x01` | BIT(0)           |
 
 Linux `sysfs` charge behaviour with `thinkpad_acpi`:
