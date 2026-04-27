@@ -62,3 +62,65 @@ If you need to query the actual hardware state for ACPI methods, you can safely 
 1. `0x46 & 0x10` for AC state.
 2. `0x38` and `0x39` to determine if a battery is inserted, charging, or discharging.
 3. `0x0f` to definitively check if the EC is currently executing a Force-Discharge or Inhibit-Charge behavior, without needing to guess based on current flow.
+
+# EC RAM Discovery: Lenovo ThinkPad L440 (Special Case)
+
+The L440 uses a flat EC RAM layout without the `0x81` page-switching mechanism found in the X230/T440p/T450s. Despite this, the same core functionalities (Thresholds, Overrides, Status) are present and reliably trackable at specific offsets.
+
+## 1. Charge Thresholds (Raw Values)
+Unlike newer models where thresholds might be hidden in pages, the L440 exposes both the Start and Stop thresholds plainly in the base EC RAM as raw hex values matching the percentage.
+
+* **Offset `0x54`**: BAT0 Charge **Start** Threshold (%)
+* **Offset `0x55`**: BAT0 Charge **Stop** Threshold (%)
+  * *Proof:* * "Charging" dump shows `00 00` (Defaults: 0% / 100%).
+    * "Inhibit" dump shows `5a 5f` (90% Start / 95% Stop).
+    * "Force-Discharge" dump shows `32 4b` (50% Start / 75% Stop).
+
+---
+
+## 2. Charge Behaviour Overrides
+The L440 does not use the `0x0f` bitmask. Instead, the force-discharge and inhibit-charge statuses are injected into distinct status bytes as individual bits.
+
+* **Inhibit-Charge Active:**
+  * Tracked at **Offset `0x53`** via `BIT(6)` (`0x40`).
+  * Normal state is `0x2c`. During Inhibit, it changes to `0x6c`.
+* **Force-Discharge Active:**
+  * Tracked at **Offset `0x57`** via `BIT(5)` (`0x20`).
+  * Normal state is `0x40`. During Force-Discharge, it changes to `0x60`.
+
+---
+
+## 3. AC Power & Battery Presence (The `0x70` Register)
+Offset `0x70` is the holy grail for physical state tracking on the L440. It elegantly combines AC connection and Battery presence.
+
+* **Offset `0x70`**: Global Power State
+  * `BIT(6)` (`0x40`): **Battery Present** (1 = Present, 0 = Removed)
+  * `BIT(5)` (`0x20`): **AC Connected** (1 = Mains, 0 = Battery)
+  * *Examples from dumps:*
+    * `0x62` (`0x40 | 0x20 | 0x02`): AC connected, Battery present.
+    * `0x42` (`0x40 | 0x02`): AC disconnected, Battery present (Discharging).
+    * `0x22` (`0x20 | 0x02`): AC connected, Battery removed.
+
+*Redundant Presence Indicator:*
+* **Offset `0x53`**: `BIT(5)` (`0x20`) also acts as a battery presence flag (drops from `0x2c` to `0x0c` when battery is removed).
+
+---
+
+## 4. Battery Charging / Discharging Status (The `0x08` Register)
+To know what current is actually doing, offset `0x08` provides the operational status.
+
+* **Offset `0x08`**: Charge/Discharge Status
+  * `BIT(7)` (`0x80`): **Discharging** (Set during normal discharge and force-discharge).
+  * `BIT(3)` (`0x08`): **Idle / Not Charging** (Set when AC is attached but battery is full, inhibited, or force-discharging).
+  * `BIT(0)` (`0x01`): **Activity Flag** (Usually set alongside bits 7 or 3. It is `0` when actively charging or when no battery is present).
+  * *Examples from dumps:*
+    * `0x00`: Actively Charging (or No Battery).
+    * `0x85`: Normal Discharging (AC disconnected).
+    * `0x89`: Force-Discharging (AC connected, but forced to drain).
+    * `0x09`: Idle / Inhibited (AC connected, holding charge).
+
+## Summary for L440 ACPI Implementation
+1. AC State: Check `0x70 & 0x20`.
+2. Battery Presence: Check `0x70 & 0x40`.
+3. Discharging: Check `0x08 & 0x80`.
+4. Overrides: Check `0x53 & 0x40` (Inhibit) and `0x57 & 0x20` (Force).
