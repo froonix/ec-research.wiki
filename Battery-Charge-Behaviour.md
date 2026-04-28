@@ -6,6 +6,13 @@
 | Start **Inhibit Charge**                             | `0xb4`          | `0xb5`          | `0x02` | BIT(1)           |
 | Stop **Inhibit Charge** <br /> (Auto Charge?)        | `0xb4`          | `0xb5`          | `0x01` | BIT(0)           |
 
+| Description                     | EC RAM | Value  | Human Readable |
+| :-----------------------------: | :----- | :----: | :------------: |
+| BAT0 **Inhibit-Charge** active  | `0x0f` | `0x01` | BIT(0)         |
+| BAT1 **Inhibit-Charge** active  | `0x0f` | `0x02` | BIT(1)         |
+| BAT0 **Force-Discharge** active | `0x0f` | `0x04` | BIT(2)         |
+| BAT1 **Force-Discharge** active | `0x0f` | `0x08` | BIT(3)         |
+
 Linux `sysfs` charge behaviour with `thinkpad_acpi`:
 * `/sys/class/power_supply/BAT?/charge_behaviour`
   - `[auto] inhibit-charge force-discharge`
