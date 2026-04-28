@@ -12,7 +12,7 @@ Linux `sysfs` charge behaviour with `thinkpad_acpi`:
 
 (With latest stock BIOS on all devices. Linux Kernel 6.1.x from Debian 12.)
 
-## T450s (Stock BIOS)
+## T450s
 ### Inhibit-Charge
 * When enabled: Immediately affects both batteries (BAT0/BAT1) and status of both batteries will be changed.
 * However, resetting it to `auto` leaves the other battery always in `inhibit-charge` behaviour!
