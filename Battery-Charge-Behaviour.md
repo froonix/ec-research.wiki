@@ -24,7 +24,9 @@ Linux `sysfs` charge behaviour with `thinkpad_acpi`:
 * When enabled: Immediately affects both batteries (BAT0/BAT1) and status of both batteries will be changed.
 * However, resetting it to `auto` leaves the other battery always in `inhibit-charge` behaviour!
 * Sometimes it throws an I/O error? (Seen on BAT1 after fiddling around with BAT0.)
+* Remains active after AC detach/attach! (tested on T440p / verify on T450s)
 
 ### Force-Discharge
 * Individual control for each battery, separate status.
 * Can be stopped by resetting the behaviour to `auto`.
+* Stops if AC is detached! (tested on T440p / verify on T450s)
