@@ -16,7 +16,7 @@ grep -E '(Scope|Device|Method) \(' dsdt.dsl | less -S
 
 ## acpi_call
 ```bash
-apt install acpi-call-dkms
+apt install acpi-call-dkms linux-headers-amd64
 modprobe acpi_call
 ```
 
