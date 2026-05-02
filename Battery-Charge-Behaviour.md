@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is dedicated exclusively to ThinkPads!
+
 | Function                                             | EC RAM (BAT0)   | EC RAM (BAT1)   | Value  | Human Readable   |
 | :---                                                 | :---:           | :---:           | :---   | :---             |
 | Start **Force Discharge** <br /> (Linux ACPI Style)  | `0xb4`          | `0xb5`          | `0x06` | BIT(1) \| BIT(2) |
