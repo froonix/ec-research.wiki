@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is dedicated exclusively to ThinkPads!
+
 ## ThinkPad T440p/T450s
 ### Stock BIOS
 #### Keyboard Backlight
