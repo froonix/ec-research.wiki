@@ -18,12 +18,19 @@ Tested with Stock BIOS and coreboot.
 * EC RAM address `0x03`:
   - Bit 4 (`0x10`): [Invert FN LED?](https://review.coreboot.org/c/coreboot/+/51179) (H8 `config3`)
     + `0x00`: Gets disabled by stock BIOS if "sticky" option is off. (FN LED represents Fn lock state)
-      * f1_to_f12_as_primary: FN LED is on if FnLk is active. (F1-F12 hotkeys)
-      * !f1_to_f12_as_primary:  FN LED is on if FnLk is active. (F1-F12 primary)
-      * FN LED is off if FnLk is inactive.
+      * with `sticky_fn=0`:
+        - `f1_to_f12_as_primary=1`: FN LED is on if FnLk is active. (F1-F12 hotkeys)
+        - `f1_to_f12_as_primary=0`:  FN LED is on if FnLk is active. (F1-F12 primary)
+        - FN LED is off if FnLk is inactive.
+      * with `sticky_fn=1`:
+        - `f1_to_f12_as_primary=0`: FN LED is on if FnLk is inactive. (F1-F12 primary)
+        - `f1_to_f12_as_primary=1`:  FN LED is on if FnLk is inactive. (F1-F12 hotkeys)
+        - FN LED is off if FnLk is active.
     + `0x10`: Gets enabled by stock BIOS if "sticky" option is on. (FN LED represents Fn sticky key state)
-      * FN LED on: If "sticky" option is on and Fn key was pressed without another key. (EC waits for next key)
-      * FN LED off: If sticky option is off, or Fn key is not waiting for another key.
+      * with `sticky_fn=0`:
+        - FN LED is only on while Fn key is pressed.
+      * with `sticky_fn=1`:
+        - FN LED is on if Fn key was pressed without another key. (EC waits for next scancode.)
 * EC RAM address `0x3b`:
   - Bit 3 (`0x08`): F1-F12 as primary
 * EC RAM address `0xce`:
