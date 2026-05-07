@@ -8,4 +8,11 @@
   - `0x2`: FN key sticky (pressed twice)
 
 ## Misc
-* Bit 4 in EC RAM address `0x03`: [Invert FN LED?](https://review.coreboot.org/c/coreboot/+/51179) (obviously set in stock BIOS; missing in coreboot at H8 `config3`)
+* EC RAM address `0x00`:
+  - Bit 3 (`0x08`): FN sticky
+* EC RAM address `0x03`:
+  - Bit 4 (`0x10`): [Invert FN LED?](https://review.coreboot.org/c/coreboot/+/51179) (obviously set in stock BIOS; missing in coreboot at H8 `config3`)
+* EC RAM address `0x3b`:
+  - Bit 3 (`0x08`): F1-F12 as primary
+* EC RAM address `0xce`:
+  - Bit 4 (`0x10`): FN/Ctrl swap
