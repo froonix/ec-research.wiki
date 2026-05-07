@@ -10,7 +10,7 @@ Tested with Stock BIOS and coreboot.
   - `0x2`: FN key sticky (pressed twice)
 
 ### Stock BIOS
-* FN+Esc doesn't toggle FnLk?! (But manual EC write works...)
+* FN+Esc doesn't toggle FnLk when "sticky" option is enabled?! (But manual EC write works...)
 * "Invert FN LED" doesn't exist as option in the setup but it's funktional.
 
 ## Misc
