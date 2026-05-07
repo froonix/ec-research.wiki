@@ -18,8 +18,8 @@ Tested with Stock BIOS and coreboot.
 ## Misc
 * EC RAM address `0x00`:
   - Bit 3 (`0x08`): FN sticky
-* EC RAM address `0x03`:
-  - Bit 4 (`0x10`): [Invert FN LED?](https://review.coreboot.org/c/coreboot/+/51179) (H8 `config3`)
+* EC RAM address `0x03`: (H8 `config3`)
+  - Bit 4 (`0x10`):
     + `0x00`: Gets disabled by stock BIOS if "sticky" option is off. (FN LED represents Fn lock state)
       * with `sticky_fn=0`:
         - `f1_to_f12_as_primary=1`: FN LED is on if FnLk is active. (F1-F12 hotkeys)
@@ -35,7 +35,7 @@ Tested with Stock BIOS and coreboot.
       * with `sticky_fn=1`:
         - FN LED is on if Fn key was pressed without another key. (EC waits for next scancode.)
 * EC RAM address `0x09`:
-  - Bit 3 (`0x08`): Another F1-F12 as primary (???)
+  - Bit 3 (`0x08`): [Invert FnLk?](https://review.coreboot.org/c/coreboot/+/51179)
 * EC RAM address `0x3b`:
   - Bit 3 (`0x08`): F1-F12 as primary
 * EC RAM address `0xce`:
