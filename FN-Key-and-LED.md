@@ -12,6 +12,9 @@ Tested with Stock BIOS and coreboot.
 ### Stock BIOS only
 * FN+Esc doesn't toggle FnLk when "sticky" option is enabled?! (But manual EC write works...)
 
+## T450s
+…
+
 ## Misc
 * EC RAM address `0x00`:
   - Bit 3 (`0x08`): FN sticky
