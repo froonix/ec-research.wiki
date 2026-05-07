@@ -21,7 +21,7 @@ Tested with Stock BIOS and coreboot.
       * f1_to_f12_as_primary: FN LED is on if FnLk is active. (F1-F12 hotkeys)
       * !f1_to_f12_as_primary:  FN LED is on if FnLk is active. (F1-F12 primary)
       * FN LED is off if FnLk is inactive.
-    + `0x10`: Gets enabled by stock BIOS if "sticky" option is on. (FN LED represents Fn sticky state)
+    + `0x10`: Gets enabled by stock BIOS if "sticky" option is on. (FN LED represents Fn sticky key state)
       * FN LED on: If "sticky" option is on and Fn key was pressed without another key. (EC waits for next key)
       * FN LED off: If sticky option is off, or Fn key is not waiting for another key.
 * EC RAM address `0x3b`:
