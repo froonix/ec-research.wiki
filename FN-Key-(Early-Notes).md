@@ -15,7 +15,9 @@ Tested with Stock BIOS and coreboot.
 * EC RAM address `0x00`:
   - Bit 3 (`0x08`): FN sticky
 * EC RAM address `0x03`:
-  - Bit 4 (`0x10`): [Invert FN LED?](https://review.coreboot.org/c/coreboot/+/51179) (obviously set in stock BIOS; missing in coreboot at H8 `config3`)
+  - Bit 4 (`0x10`): [Invert FN LED?](https://review.coreboot.org/c/coreboot/+/51179) (H8 `config3`)
+    + `0x00`: Gets disabled if sticky option is off. (FN LED represents FnLk state)
+    + `0x10`: Gets enabled if sticky option is on. (FN LED represents Fn key state)
 * EC RAM address `0x3b`:
   - Bit 3 (`0x08`): F1-F12 as primary
 * EC RAM address `0xce`:
