@@ -34,6 +34,8 @@ Tested with Stock BIOS and coreboot.
         - FN LED is only on while Fn key is pressed.
       * with `sticky_fn=1`:
         - FN LED is on if Fn key was pressed without another key. (EC waits for next scancode.)
+* EC RAM address `0x09`:
+  - Bit 3 (`0x08`): Another F1-F12 as primary (???)
 * EC RAM address `0x3b`:
   - Bit 3 (`0x08`): F1-F12 as primary
 * EC RAM address `0xce`:
