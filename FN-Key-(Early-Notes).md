@@ -8,10 +8,8 @@ Tested with Stock BIOS and coreboot.
   - `0x0`: FN key not pressed
   - `0x1`: FN key pressed (waiting for another key)
   - `0x2`: FN key sticky (pressed twice)
-
-### Stock BIOS
 * FN+Esc doesn't toggle FnLk when "sticky" option is enabled?! (But manual EC write works...)
-* "Invert FN LED" doesn't exist as option in the setup but it's funktional.
+* "Invert FN LED" doesn't exist as option in the stock BIOS but it's funktional.
 
 ## Misc
 * EC RAM address `0x00`:
