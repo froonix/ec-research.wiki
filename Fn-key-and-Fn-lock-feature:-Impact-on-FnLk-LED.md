@@ -1,6 +1,10 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
+# New content
+...
+
+# Old content (outdated!)
 ## T440p
 Tested with Stock BIOS and coreboot.
 
