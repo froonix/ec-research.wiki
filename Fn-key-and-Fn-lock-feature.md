@@ -24,6 +24,7 @@
 | `0xc4` > `0x03`  | **1** |   0   | `0x04` |   0   | **on** |   off  | **primary** | LED is always off                            |
 | Fn+Esc pressed   | **1** |   0   | `0x04` | **1** | **on** | **on** |   hotkeys   | LED is always on                             |
 | `0x08` > `0x09`  | **1** |   0   | `0x08` | **1** | **on** | **on** | **primary** | LED is always on                             |
+| `0x10` > `0x3b`  | **1** |   0   | `0x08` |   0   | **on** |   off  |   hotkeys   | LED is always off                            |
 
 ### Sticky Fn State
 Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
