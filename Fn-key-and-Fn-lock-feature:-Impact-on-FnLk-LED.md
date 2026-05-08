@@ -2,8 +2,8 @@
 > This page is dedicated exclusively to ThinkPads!
 
 # New content
-| Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | Bit 3 @ `0x00` <br /> <sub>(sticky_fn)</sub> | Bit 4 @ `0x03` <br /> <sub>(sticky_fnlock_led)</sub> | Bit 3 @ `0x09` <br /> <sub>(UNNAMED_INVERT_FLAG)</sub> | Bit 3 @ `0x3b` <br /> <sub>(f1_to_f12_as_primary)</sub> | FnLk LED state <br /> <sub>(green LED @ Fn key)</sub> | FnLk LED state <br /> <sub>(after pressing Fn+Esc)</sub> | Notes |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | `0x00` <br /> <sub>Bit 3</sub> | `0x03` <br /> <sub>Bit 4</sub> | `0x09` <br /> <sub>Bit 3</sub> | `0x3b` <br /> <sub>Bit 3</sub> | FnLk LED state <br /> <sub>(before/after Fn+Esc)</sub> | Notes |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` |
 
 # Old content (outdated!)
