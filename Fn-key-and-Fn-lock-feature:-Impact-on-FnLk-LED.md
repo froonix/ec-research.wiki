@@ -2,9 +2,9 @@
 > This page is dedicated exclusively to ThinkPads!
 
 # New content
-| Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | `0x00` <br /> <sub>Bit 3</sub> | `0x03` <br /> <sub>Bit 4</sub> | `0x09` <br /> <sub>Bit 3</sub> | `0x3b` <br /> <sub>Bit 3</sub> | FnLk LED state <br /> <sub>(before/after Fn+Esc)</sub> | Notes |
+| Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | `0x00` <br /> <sub>Bit 3</sub> | `0x03` <br /> <sub>Bit 4</sub> | `0x09` <br /> <sub>Bit 3</sub> | `0x3b` <br /> <sub>Bit 3</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | 1 | 0 | 0 / 1 | -
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | 1 | 0 | off / on / - | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
 
 # Old content (outdated!)
 ## T440p
