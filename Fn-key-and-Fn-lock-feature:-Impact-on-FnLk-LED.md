@@ -5,22 +5,20 @@
 ## Coreboot
 ### Bits (as of 2026-05-07)
 * Bit 3 @ `0x00`: *sticky_fn*
-* Bit 3 @ `0x3b`: *f1_to_f12_as_primary*
+* Bit 3 @ `0x3b`: *f1_to_f12_as_primary* (**!**)
 * Bit 4 @ `0xce`: *fn_ctrl_swap*
 
 ### New Bits (WIP)
 * Bit 4 @ `0x03`: Sticky FN Lock LED?
-* Bit 3 @ `0x09`: [FN Lock Inversion](https://review.coreboot.org/c/coreboot/+/51179)?
+* Bit 2-3 @ `0x09`: [FN Lock Inversion](https://review.coreboot.org/c/coreboot/+/51179)?
 
 ## Stock BIOS
-| Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bit 3 @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
+| Stock BIOS settings <br /> <sub>(verified with T440p/T450s)</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | **1** | 0 / **1** | off / **on** / `-` | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
-| `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` | 0 | 0 | 0 | 0 / **1** | off / **on** / `-` | <sub>LED is on if hotkeys are active. <br /> LED is off if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
-| `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | **1** | **1** | **1** | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
-| `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | 0 | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
-
-***Note**: Possibly there are more bits affected in `0x09`? (<u>TODO: Compare saved EC RAM Dumps again!</u>)*
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | `0x08` | 0 / **1** | off / **on** / `-` | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` | 0 | 0 | `0x04` | 0 / **1** | off / **on** / `-` | <sub>LED is on if hotkeys are active. <br /> LED is off if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
+| `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | **1** | **1** | `0x08` | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
+| `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | `0x04` | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
 
 # Old content (outdated!)
 ## T440p
