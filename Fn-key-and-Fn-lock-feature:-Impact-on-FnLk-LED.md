@@ -7,9 +7,12 @@
 * Bit 3 @ `0x3b`: *f1_to_f12_as_primary* (**!**)
 * Bit 4 @ `0xce`: *fn_ctrl_swap*
 
-### New Bits (WIP)
-* Bit 4 @ `0x03`: Sticky FN Lock LED?
-* Bit 2-3 @ `0x09`: [FN Lock Inversion](https://review.coreboot.org/c/coreboot/+/51179)?
+### New Bit Logic (WIP)
+* Bit 3 @ `0x00`: unchanged (*sticky_fn*)
+* Bit 4 @ `0x03`: **Sticky FN Lock LED?**
+* Bit 2-3 @ `0x09`: **real *f1_to_f12_as_primary* toggle**
+* Bit 3 @ `0x3b`: **not used anymore** (reserved for Fn+Esc action)
+* Bit 4 @ `0xce`: unchanged (*fn_ctrl_swap*)
 
 ## Stock BIOS
 | Stock BIOS settings <br /> <sub>(verified with T440p/T450s)</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
