@@ -1,7 +1,18 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
-# New content
+
+## Coreboot
+### Bits (as of 2026-05-07)
+* Bit 3 @ `0x00`: *sticky_fn*
+* Bit 3 @ `0x3b`: *f1_to_f12_as_primary*
+* Bit 4 @ `0xce`: *fn_ctrl_swap*
+
+### New Bits (WIP)
+* Bit 4 @ `0x03`: Sticky FN Lock LED?
+* Bit 3 @ `0x09`: [FN Lock Inversion](https://review.coreboot.org/c/coreboot/+/51179)?
+
+## Stock BIOS
 | Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bit 3 @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | 1 | 0 / 1 | off / on / - | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
