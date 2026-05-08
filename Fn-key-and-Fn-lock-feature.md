@@ -1,6 +1,9 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
+* Motivation: Impact on FnLk LED?
+* Results: Oh boy, that's a gold mine!
+
 ## Coreboot
 ### Bits (as of 2026-05-07)
 * Bit 3 @ `0x00`: *sticky_fn*
