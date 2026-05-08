@@ -15,10 +15,10 @@
 ## Stock BIOS
 | Stock BIOS settings <br /> <sub>(T440p / [VERIFY:T450s])</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bit 3 @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | 1 | 0 / 1 | off / on / - | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
-| `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` | 0 | 0 | 0 | 0 / 1 | off / on / - | <sub>LED is on if hotkeys are active. <br /> LED is off if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
-| `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | 1 | 1 | 1 | 0 / - | off / - / on | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
-| `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | 1 | 1 | 0 | 0 / - | off / - / on | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | **1** | 0 / **1** | off / **on** / `-` | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` | 0 | 0 | 0 | 0 / **1** | off / **on** / `-` | <sub>LED is on if hotkeys are active. <br /> LED is off if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
+| `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | **1** | **1** | **1** | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
+| `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | 0 | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
 
 # Old content (outdated!)
 ## T440p
