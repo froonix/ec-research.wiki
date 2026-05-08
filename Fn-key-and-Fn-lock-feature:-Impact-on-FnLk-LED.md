@@ -1,7 +1,6 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
-
 ## Coreboot
 ### Bits (as of 2026-05-07)
 * Bit 3 @ `0x00`: *sticky_fn*
