@@ -20,6 +20,8 @@
 | `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | **1** | **1** | **1** | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
 | `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | 0 | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
 
+***Note**: Possibly there are more bits affected in `0x09`? (<u>TODO: Compare saved EC RAM Dumps again!</u>)*
+
 # Old content (outdated!)
 ## T440p
 Tested with Stock BIOS and coreboot.
