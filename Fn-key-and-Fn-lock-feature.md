@@ -53,4 +53,4 @@ Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
 * [****WIP****] (fix for f1_to_f12_as_primary)
 
 ### Other Changes (Credits)
-* [CB:51179](https://review.coreboot.org/c/coreboot/+/51179) by *Jamal Wright*
+* [CB:51179](https://review.coreboot.org/c/coreboot/+/51179) by **Jamal Wright** (*"T440P: Enable FN Lock Inversion"*)
