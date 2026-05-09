@@ -40,8 +40,8 @@ Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
 * Bit 4 @ `0xce`: *fn_ctrl_swap*
 
 ### Proposed Bit Logic (WIP)
-* Bit 3 @ `0x00` (part of `config0`): unchanged (*sticky_fn*)
-* Bit 4 @ `0x03` (part of `config3`): [Sticky FnLock LED](https://review.coreboot.org/c/coreboot/+/92601)
+* Bit 3 @ `0x00`: unchanged (*sticky_fn*)
+* Bit 4 @ `0x03`: new [Sticky FnLock LED](https://review.coreboot.org/c/coreboot/+/92601)
 * Bit 2-3 @ `0x09`: **real *f1_to_f12_as_primary* toggle**
 * Bit 3 @ `0x3b`: **not used anymore** (reserved for Fn+Esc action)
 * Bit 4 @ `0xce`: unchanged (*fn_ctrl_swap*)
