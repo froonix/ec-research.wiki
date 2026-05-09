@@ -5,6 +5,9 @@
 * Results: Oh boy, that's a gold mine!
 
 ## Stock BIOS
+* T440p: BIOS 2.56 / ECP 1.13
+* T450s: BIOS 1.37 / ECP 1.04
+
 | Stock BIOS settings <br /> <sub>(verified with T440p/T450s)</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | `0x08` | 0 / **1** | off / **on** / `-` | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
