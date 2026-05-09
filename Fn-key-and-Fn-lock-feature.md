@@ -63,7 +63,7 @@ Tested with branch [fnx/builds/26.03+fnx2](https://github.com/froonix/coreboot/c
 | `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | **1** | **1** | `0x09` | 0 / **1** | off / off / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is **not** ignored!</sub>
 | `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | `0x05` | 0 / **1** | off / off / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is **not** ignored!</sub>
 
-*Result: Behaviour matches stock BIOS. However, Fn+Esc is functional with coreboot while `sticky_fn=1` is enabled! (It's ignored with stock BIOS.)*
+*Result: New behaviour matches stock BIOS. However, Fn+Esc is functional with coreboot while `sticky_fn=1` is enabled! (It's ignored with stock BIOS.)*
 
 ### Other Changes (Credits)
 * [CB:51179](https://review.coreboot.org/c/coreboot/+/51179) by **Jamal Wright** (*"T440P: Enable FN Lock Inversion"*)
