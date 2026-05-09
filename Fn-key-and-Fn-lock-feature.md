@@ -53,8 +53,8 @@ Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
 * [CB:92604](https://review.coreboot.org/c/coreboot/+/92604) (*"ec/lenovo/h8: Fix 'f1_to_f12_as_primary' EC RAM registers"*)
 * <s>[CB:92605](https://review.coreboot.org/c/coreboot/+/92605) (*"[ABANDONED] ec/lenovo/h8: Implement FnLock LED"*)</s>
 
-#### Combined Patch Testing (with [CB:92604](https://review.coreboot.org/c/coreboot/+/92604)/[CB:92601](https://review.coreboot.org/c/coreboot/+/92601)/[CB:92602](https://review.coreboot.org/c/coreboot/+/92602))
-Tested with branch [fnx/builds/26.03+fnx2](https://github.com/froonix/coreboot/commits/fnx/builds/26.03%2Bfnx2) on T440p.
+#### Combined Patch Testing
+Tested with branch [fnx/builds/26.03+fnx2](https://github.com/froonix/coreboot/commits/fnx/builds/26.03%2Bfnx2) on T440p, with [CB:92604](https://review.coreboot.org/c/coreboot/+/92604)/[CB:92601](https://review.coreboot.org/c/coreboot/+/92601)/[CB:92602](https://review.coreboot.org/c/coreboot/+/92602).
 
 | nvramtool settings | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
