@@ -53,8 +53,17 @@ Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
 * [CB:92604](https://review.coreboot.org/c/coreboot/+/92604) (*"ec/lenovo/h8: Fix 'f1_to_f12_as_primary' EC RAM registers"*)
 * <s>[CB:92605](https://review.coreboot.org/c/coreboot/+/92605) (*"[ABANDONED] ec/lenovo/h8: Implement FnLock LED"*)</s>
 
-#### Coreboot Table (like Stock BIOS at the top)
-*TODO*
+#### Combined Patch Testing (with [CB:92604](https://review.coreboot.org/c/coreboot/+/92604)/[CB:92601](https://review.coreboot.org/c/coreboot/+/92601)/[CB:92602](https://review.coreboot.org/c/coreboot/+/92602))
+Tested with branch [fnx/builds/26.03+fnx2](https://github.com/froonix/coreboot/commits/fnx/builds/26.03%2Bfnx2) on T440p.
+
+| nvramtool settings | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | `0x09` | 0 / **1** | off / **on** / `-` | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
+| `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` | 0 | 0 | `0x05` | 0 / **1** | off / **on** / `-` | <sub>LED is on if hotkeys are active. <br /> LED is off if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
+| `sticky_fn=1` <br /> `f1_to_f12_as_primary=0` | **1** | **1** | `0x09` | 0 / **1** | off / off / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is **not** ignored!</sub>
+| `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | `0x05` | 0 / **1** | off / off / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is **not** ignored!</sub>
+
+*Result: Behaviour matches stock BIOS. However, Fn+Esc is functional with coreboot while `stick_fn=1` is active! (It's ignored with stock BIOS.)*
 
 ### Other Changes (Credits)
 * [CB:51179](https://review.coreboot.org/c/coreboot/+/51179) by **Jamal Wright** (*"T440P: Enable FN Lock Inversion"*)
