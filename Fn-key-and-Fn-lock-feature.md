@@ -1,9 +1,6 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
-* Motivation: Impact on FnLk LED?
-* Results: Oh boy, that's a gold mine!
-
 ## Stock BIOS
 * T440p: BIOS 2.56 / ECP 1.13
 * T450s: BIOS 1.37 / ECP 1.04
