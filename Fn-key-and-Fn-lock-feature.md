@@ -45,3 +45,12 @@ Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
 * Bit 2-3 @ `0x09`: **real *f1_to_f12_as_primary* toggle**
 * Bit 3 @ `0x3b`: **not used anymore** (reserved for Fn+Esc action)
 * Bit 4 @ `0xce`: unchanged (*fn_ctrl_swap*)
+
+### Pending Changes
+* [CB:92601](https://review.coreboot.org/c/coreboot/+/92601) (*"ec/lenovo/h8: Implement FnLock LED"*)
+  - [CB:92602](https://review.coreboot.org/c/coreboot/+/92602) (*"mb/lenovo/haswell: Enable H8_HAS_FNLOCK_LED"*)
+  - [CB:92603](https://review.coreboot.org/c/coreboot/+/92603) (*"mb/lenovo/sklkbl_thinkpad: Enable H8_HAS_FNLOCK_LED"*)
+* [****WIP****] (fix for f1_to_f12_as_primary)
+
+### Other Changes (Credits)
+* [CB:51179](https://review.coreboot.org/c/coreboot/+/51179) by *Jamal Wright*
