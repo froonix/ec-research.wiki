@@ -39,7 +39,7 @@ Bits 0-1 in `0x0e` are obviously reserved for sticky Fn operation!
 * Bit 3 @ `0x3b`: *f1_to_f12_as_primary* (**!**)
 * Bit 4 @ `0xce`: *fn_ctrl_swap*
 
-### Proposed Bit Logic
+### Proposed Bit Usage
 * Bit 3 @ `0x00`: unchanged (*sticky_fn*)
 * Bit 4 @ `0x03`: add [FnLock LED](https://review.coreboot.org/c/coreboot/+/92601) support
 * Bit 2-3 @ `0x09`: change [*f1_to_f12_as_primary*](https://review.coreboot.org/c/coreboot/+/92604) EC RAM flag
