@@ -4,7 +4,7 @@
 ## Stock BIOS (L series)
 * L440: BIOS 1.93 / ECP 1.11
 
-| Stock BIOS settings | Bit 0 @ `0x51` <br /> Bit 0 @ `0xc2` <br /> Bit 0 @ `0xc6` | Bit 7 @ `0xc5` | Bit 4 @ `0x0a` <br /> Bit 4 @ `0x51` <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
+| Stock BIOS settings | <sup>Bit 0 @ `0x51` <br /> Bit 0 @ `0xc2` <br /> Bit 0 @ `0xc6`</sup> | <sup>Bit 7 @ `0xc5`</sup> | <sup>Bit 4 @ `0x0a` <br /> Bit 4 @ `0x51`</sup> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | <br /> <sup>FnLk LED state</sup> <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | `sticky_fn=0` <br /> `f1_to_f12_as_primary=0` | 0 | 0 | 0 / **1** | off / **on** / `-` | <sub>LED is off if hotkeys are active. <br /> LED is on if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
 | `sticky_fn=0` <br /> `f1_to_f12_as_primary=1` | 0 | **1** | 0 / **1** | off / **on** / `-` | <sub>LED is on if hotkeys are active. <br /> LED is off if F1-F12 are active. <br /> Not affected by Fn keypress.</sub>
