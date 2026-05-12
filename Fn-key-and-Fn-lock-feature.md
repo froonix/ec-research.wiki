@@ -23,7 +23,7 @@
 | `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | `0x04` | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
 
 TODO:
-* Bit 0 @ `0x78`: f1_to_f12_as_primary=1?
+* Bit 0 @ `0x78`: f1_to_f12_as_primary=1? (T440p)
 
 ### Test: EC Writes
 | Test Case <br /> <sub>(T440p)</sub> | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @</sub> <br /> `0x3b` | <sub>Sticky <br /> Fn</sub> | <sub>FnLk <br /> LED</sub> | <sub>F1-F12 <br /> mapping</sub> | Notes |
