@@ -2,7 +2,7 @@
 > This page is dedicated exclusively to ThinkPads!
 
 ## Stock BIOS (L series)
-* ****L440****: BIOS 1.93 / ECP 1.11 (*tested by [killerbees19](https://github.com/killerbees19)*)
+* [2026-05-12] ****L440****: BIOS 1.93 / ECP 1.11 (*tested by [killerbees19](https://github.com/killerbees19)*)
 
 | Stock BIOS settings | <sup>Bit 0 @ `0x51` <br /> Bit 0 @ `0xc2` <br /> Bit 0 @ `0xc6`</sup> | <sup>Bit 7 @ `0xc5`</sup> | <sup>Bit 4 @ `0x0a` <br /> Bit 4 @ `0x51`</sup> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | <br /> <sup>FnLk LED state</sup> <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -12,9 +12,9 @@
 | `sticky_fn=1` <br /> `f1_to_f12_as_primary=1` | **1** | **1** | 0 / `-` | off / `-` / **on** | <sub>LED is always off by default. <br /> LED is on while Fn key is active. <br /> Fn+Esc is ignored!</sub>
 
 ## Stock BIOS (T/X series)
-* ****T440p****: BIOS 2.56 / ECP 1.13 (*tested by [killerbees19](https://github.com/killerbees19)*)
-* ****T450s****: BIOS 1.37 / ECP 1.04 (*tested by [killerbees19](https://github.com/killerbees19)*)
-* ****X1 Carbon Gen 9****: BIOS 1.77 / ECP 1.37
+* [2026-05-08] ****T440p****: BIOS 2.56 / ECP 1.13 (*tested by [killerbees19](https://github.com/killerbees19)*)
+* [2026-05-08] ****T450s****: BIOS 1.37 / ECP 1.04 (*tested by [killerbees19](https://github.com/killerbees19)*)
+* [2026-05-13] ****X1 Carbon Gen 9****: BIOS 1.77 / ECP 1.37
 
 | Stock BIOS settings | <sub>Bit 3 @</sub> <br /> `0x00` | <sub>Bit 4 @</sub> <br /> `0x03` | <sub>Bits @</sub> <br /> `0x09` | <sub>Bit 3 @ `0x3b`</sub> <br /> <sub>(1) default value <br /> (2) after Fn+Esc <br /> &nbsp;</sub> | FnLk LED state <br /> <sub>(1) default state <br /> (2) after Fn+Esc <br /> (3) Fn keypress</sub></sub> | Notes |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
