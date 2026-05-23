@@ -1,6 +1,11 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
+## Backlit Keyboard Detection
+Possible candidate: Bit 6 @ `0x34`
+
+Confirmed with X230/T440p/T450s!
+
 ## ThinkPad T440p/T450s
 ### Stock BIOS
 #### Keyboard Backlight
@@ -47,17 +52,6 @@ Can be turned off (0) and on (1-2) via ACPI/sysfs, correct status reported.
 
 ## ThinkPad X230
 Either ThinkLight or Backlight, you can't use both at the same time! One disables the other, even when controlled directly via `ectool`.
-
-### Hardware Support
-Possible candidates to detect backlight hardware: `0x34` (bit 5), `0x38` (bit 0), …
-
-```
-kbl-both.txt                    30   40 00 00 00 71 04 00 00 c4 00 20 10 00 50 00 00 
-kbl-keyboard-only.txt           30   40 00 00 00 71 04 00 00 c4 00 20 10 00 50 00 00 
-kbl-non-backlit-keyboard-1.txt  30   40 00 00 00 31 04 00 00 c3 00 20 10 00 50 00 00 
-kbl-non-backlit-keyboard-2.txt  30   40 00 00 00 31 04 00 00 c3 00 20 10 00 50 00 00 
-kbl-thinklight-only.txt         30   40 00 00 00 71 04 00 00 c3 00 20 10 00 50 00 00
-```
 
 ### Stock BIOS
 ### BIOS Options
