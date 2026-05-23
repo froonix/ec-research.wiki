@@ -49,6 +49,14 @@ Can be turned off (0) and on (1-2) via ACPI/sysfs, correct status reported.
 Either ThinkLight or Backlight, you can't use both at the same time! One disables the other, even when controlled directly via `ectool`.
 
 ### Stock BIOS
+### BIOS Options
+Config » Keyboard/Mouse » Keyboard Illumination Control
+
+EC RAM address: `0x01`
+* ThinkLight Only: `0x08` (bit 3)
+* Keyboard Backlight Only: `0x04` (bit 2) 
+* Both: `0x00`
+
 #### Keyboard Backlight
 Can be turned off (0) and on (1-2) via ACPI/sysfs, get/set/clear BIT(6)/BIT(7) with `ectool -w 0x0d -z ...` works.
 
