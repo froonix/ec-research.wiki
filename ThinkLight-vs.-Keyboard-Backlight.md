@@ -63,7 +63,7 @@ kbl-thinklight-only.txt         30   40 00 00 00 71 04 00 00 c3 00 20 10 00 50 0
 ### BIOS Options
 Config » Keyboard/Mouse » Keyboard Illumination Control
 
-EC RAM address: `0x01`
+EC RAM address: `0x01` (bit 2-3 confirmed)
 * ThinkLight Only: `0x08` (bit 3)
 * Keyboard Backlight Only: `0x04` (bit 2) 
 * Both: `0x00`
