@@ -9,3 +9,5 @@ T440p/T450s (TODO: X230), possible candidates for cycle count...
 Verified with 3 batteries, 9 more to go!
 
 See _BIX() at T480 ACPI dumps.
+
+See: [CB:93029](https://review.coreboot.org/c/coreboot/+/93029)
