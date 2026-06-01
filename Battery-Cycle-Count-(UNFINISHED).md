@@ -1,6 +1,6 @@
 Temporary notes for: https://github.com/froonix/ec-research/blob/main/documentation/lenovo/h8/pages.md
 
-T440p/T450s (TODO: X230), possible candidates for cycle count...
+X200/X230/T440p/T450s, possible candidates for cycle count...
 
 * Page `0x01` (BAT0) / `0x11` (BAT1)
 * Offset: `0xa4`
