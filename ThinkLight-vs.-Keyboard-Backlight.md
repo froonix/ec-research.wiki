@@ -6,6 +6,8 @@ Possible candidate: Bit 6 @ `0x34`
 
 Confirmed with X230/T440p/T450s!
 
+([CB:92929](https://review.coreboot.org/c/coreboot/+/92929))
+
 ## ThinkPad T440p/T450s
 ### Stock BIOS
 #### Keyboard Backlight
