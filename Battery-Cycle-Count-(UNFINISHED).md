@@ -6,7 +6,7 @@ X200/X230/T440p/T450s, possible candidates for cycle count...
 * Offset: `0xa4`
 * Width: 16-bit
 
-Verified with 3 batteries, 9 more to go!
+Verified with 4 batteries, 9 more to go!
 
 See _BIX() at T480 ACPI dumps.
 
