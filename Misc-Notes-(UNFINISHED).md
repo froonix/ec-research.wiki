@@ -13,4 +13,5 @@ Research various battery fields from tp_smapi:
 * temperature
 * first_use_date
 * manufacture_date
+* group?_voltage
 * ...
