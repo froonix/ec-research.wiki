@@ -1,13 +1,15 @@
 > [!NOTE]
 > This page is dedicated exclusively to ThinkPads!
 
-| Function                                             | EC RAM (BAT0)   | EC RAM (BAT1)   | Value  | Human Readable   |
-| :---                                                 | :---:           | :---:           | :---   | :---             |
-| Start **Force Discharge** <br /> (Linux ACPI Style)  | `0xb4`          | `0xb5`          | `0x06` | BIT(1) \| BIT(2) |
-| Start **Force Discharge** <br /> (RAW/EC Style)      | `0xb4`          | `0xb5`          | `0x04` | BIT(2)           |
-| Stop **Force Discharge** <br /> (Auto Charge?)       | `0xb4`          | `0xb5`          | `0x03` | BIT(0) \| BIT(1) |
-| Start **Inhibit Charge**                             | `0xb4`          | `0xb5`          | `0x02` | BIT(1)           |
-| Stop **Inhibit Charge** <br /> (Auto Charge?)        | `0xb4`          | `0xb5`          | `0x01` | BIT(0)           |
+| Function                                                | EC RAM <br /> (BAT0) | EC RAM <br /> (BAT1) | Value           | Human Readable   |
+| :-----------------------------------------------------: | :------------------: | :------------------: | :-------------: | :--------------: |
+| Start **Force Discharge** <br /> (Linux ACPI Style)     | `0xb4`               | `0xb5`               | `0x06`          | BIT(1) \| BIT(2) |
+| <s>Start **Force Discharge** <br /> (RAW/EC Style) </s> |  <s>`0xb4` </s>      |  <s>`0xb5`</s>       |  <s>`0x04` </s> |  <s>BIT(2) </s>  |
+| Stop **Force Discharge** <br /> (Auto Charge?)          | `0xb4`               | `0xb5`               | `0x03`          | BIT(0) \| BIT(1) |
+| Start **Inhibit Charge**                                | `0xb4`               | `0xb5`               | `0x02`          | BIT(1)           |
+| Stop **Inhibit Charge** <br /> (Auto Charge?)           | `0xb4`               | `0xb5`               | `0x01`          | BIT(0)           |
+
+(See comments in [CB:93200](https://review.coreboot.org/c/coreboot/+/93200) why `0x04` is a bad idea!)
 
 | Battery | Status                     | EC RAM | Value  | Human Readable |
 | :-----: | :------------------------: | :----- | :----: | :------------: |
