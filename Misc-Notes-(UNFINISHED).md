@@ -9,12 +9,12 @@
 ## TODO
 Research various battery fields from tp_smapi:
 
-* ✨ <s>power_avg</s>/current_avg: 0xa6 @ 0x01/0x11? (UNVERIFIED!)
-* ✅ first_use_date: 0xa4 @ 0x02/0x12? (16bit)
-* ✅ manufacture_date: 0xa8 @ 0x02/0x12? (16bit)
-* ✅ barcoding: page 0x07/0x17
-* ❌ group?_voltage: n/a
-* ❌ temperature: n/a
+* ✨ <s>power_avg</s>/current_avg: `0xa6` @ page `0x01`/`0x11` (**UNVERIFIED**!)
+* ✅ **first_use_date**: register `0xa4` @ page `0x02`/`0x12` (16-bit; see below for decoding)
+* ✅ **manufacture_date**: register `0xa8` @ page `0x02`/`0x12` (16-bit; see below for decoding)
+* ✅ **barcoding**: page `0x07`/`0x17` (128-bit; ASCII)
+* ❌ **group?_voltage:** _n/a_
+* ❌ **temperature**: _n/a_
 * ...
 
 ### Decode Date
