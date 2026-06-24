@@ -16,3 +16,10 @@ Research various battery fields from tp_smapi:
 * barcoding: page 0x07/0x17
 * group?_voltage: n/a
 * ...
+
+### Decode Date
+```bash
+# $v = Little Endian ("00 11" from a dump is 0x1100 in this example)
+php -r 'var_dump($v = 0x1100, $v & 0x1F, ($v >> 5) & 0xF, ($v >> 9) + 1980);'
+```
+
