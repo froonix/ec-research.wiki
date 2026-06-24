@@ -13,7 +13,7 @@ Research various battery fields from tp_smapi:
 * ✅ **first_use_date**: register `0xa4` @ page `0x02`/`0x12` (16-bit; see below for decoding)
 * ✅ **manufacture_date**: register `0xa8` @ page `0x02`/`0x12` (16-bit; see below for decoding)
 * ✅ **barcoding**: `0xa0` @ page `0x07`/`0x17` (128-bit; ASCII)
-* ❌ **group?_voltage:** _n/a_
+* ❌ **group{0..3}_voltage:** _n/a_
 * ❌ **temperature**: _n/a_
 * ...
 
