@@ -7,6 +7,8 @@
 * Address `0x78`: ?
 
 ## TODO
+Temporary notes for: https://github.com/froonix/ec-research/blob/main/documentation/lenovo/h8/pages.md
+
 Research various battery fields from tp_smapi:
 
 * ✨ <s>power_avg</s>/current_avg: `0xa6` @ page `0x01`/`0x11` (**UNVERIFIED**!)
