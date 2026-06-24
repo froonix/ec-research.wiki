@@ -17,9 +17,20 @@ Research various battery fields from tp_smapi:
 * group?_voltage: n/a
 * ...
 
-### Decode Date
+### Decode Data
+`$v = Little Endian ("00 11" from a dump is 0x1100 in this example)`
+
+#### Date
+Credits: [show_tp_ec_bat_date() @ tp_smapi.c](https://github.com/linux-thinkpad/tp_smapi/blob/master/tp_smapi.c)
+
 ```bash
-# $v = Little Endian ("00 11" from a dump is 0x1100 in this example)
-php -r 'var_dump($v = 0x1100, $v & 0x1F, ($v >> 5) & 0xF, ($v >> 9) + 1980);'
+php -r '$v = 0x4498; printf("%04d-%02d-%02d\n", ($v >> 9) + 1980, ($v >> 5) & 0xF, $v & 0x1F);'
+```
+
+#### Temperature (°C)
+Credits: [show_battery_temperature() @ tp_smapi.c](https://github.com/linux-thinkpad/tp_smapi/blob/master/tp_smapi.c)
+
+```bash
+php -r '$v = 0x0bf0 * 10; printf("%f\n", ($v - -273.15) / 1000);'
 ```
 
