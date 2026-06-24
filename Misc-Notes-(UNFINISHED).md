@@ -9,9 +9,10 @@
 ## TODO
 Research various battery fields from tp_smapi:
 
-* power_avg
-* temperature
-* first_use_date
-* manufacture_date
-* group?_voltage
+* <s>power_avg</s>/current_avg: 0xa6 @ 0x01/0x11?
+* temperature: 0xa8 @ 0x02/0x12? (deci-Kelvin?)
+* first_use_date: 0xa4 @ 0x02/0x12? (16bit)
+* manufacture_date: 0xa8 @ 0x02/0x12? (16bit)
+* barcoding: page 0x07/0x17
+* group?_voltage: n/a
 * ...
